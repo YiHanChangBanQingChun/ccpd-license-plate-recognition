@@ -1,0 +1,47 @@
+# Local environments, caches and editor settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.DS_Store
+._*
+Thumbs.db
+.env
+.env.*
+!.env.example
+# Download archives, binary model weights and local backups
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.xz
+*.7z
+*.rar
+*.whl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bak
+
+# Downloaded CCPD and generated dataset copies
+/data/
+/work/
+/.ultralytics/
+/.style-backup-*/
+# Keep small experiment metrics and figures under runs/
+
+# Local data, per-sample predictions and machine-specific notes
+/data/
+/runs/
+/outputs/
+AGENTS.md
+/.ccpd-recovery.py
+/.crop_study.py
