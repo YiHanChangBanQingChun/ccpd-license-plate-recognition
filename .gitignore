@@ -1,4 +1,4 @@
-# Local environments, caches and editor settings
+# Local environments, caches and editor files
 .venv/
 venv/
 __pycache__/
@@ -14,7 +14,14 @@ Thumbs.db
 .env
 .env.*
 !.env.example
-# Download archives, binary model weights and local backups
+AGENTS.md
+*.bak
+*.log
+
+# Downloaded datasets, full training runs and raw exports
+/data/
+/runs/
+/outputs/
 *.zip
 *.tar
 *.tar.gz
@@ -24,24 +31,21 @@ Thumbs.db
 *.7z
 *.rar
 *.whl
+
+# Binary model files. Allow only named inference exports below.
 *.pt
 *.pth
 *.ckpt
 *.safetensors
 *.onnx
-*.bak
 
-# Downloaded CCPD and generated dataset copies
-/data/
+# Dataset indexes, local experiments and machine-specific scripts
 /work/
 /.ultralytics/
 /.style-backup-*/
-# Keep small experiment metrics and figures under runs/
-
-# Local data, per-sample predictions and machine-specific notes
-/data/
-/runs/
-/outputs/
-AGENTS.md
 /.ccpd-recovery.py
 /.crop_study.py
+
+# Reviewed exports. Keep aggregate plots and summaries in results/.
+!/weights/cornernet-ccpd.pt
+!/weights/crnn-ccpd.pt
